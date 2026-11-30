@@ -1,0 +1,6 @@
+.venv/
+.venv-py315/
+__pycache__/
+/datasets/
+/runs/
+*.pt
